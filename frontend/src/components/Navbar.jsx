@@ -43,7 +43,7 @@ const Navbar = () => {
         {
           token && userData
             ? ''
-            : <NavLink target='_blank' to={"http://localhost:5174/"} className={`flex items-center`}>
+            : <NavLink target='_blank' to={"https://doctorplus-admin.onrender.com"} className={`flex items-center`}>
               <li className='py-1.5 px-5 text-xs border border-primary rounded-full hover:bg-primary hover:text-white transition-all duration-500'>Admin Panel</li>
             </NavLink>
         }

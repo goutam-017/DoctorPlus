@@ -17,7 +17,7 @@ const Header = () => {
                     <a href="#speciality" className='flex items-center gap-2 bg-white px-8 py-3 rounded-full text-black text-sm m-auto md:m-0 hover:scale-105 transition-all duration-300 '>
                         Book appointment
                     </a>
-                    <a href="/Contact" className='flex items-center gap-2 bg-white px-8 py-3 rounded-full text-black text-sm m-auto md:m-0 hover:scale-105 transition-all duration-300'>
+                    <a href="/contact" className='flex items-center gap-2 bg-white px-8 py-3 rounded-full text-black text-sm m-auto md:m-0 hover:scale-105 transition-all duration-300'>
                         Contact with US
                     </a>
                 </div>

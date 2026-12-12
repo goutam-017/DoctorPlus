@@ -1,5 +1,6 @@
 import React from 'react'
 import { assets } from '../assets/assets'
+import { NavLink } from 'react-router-dom'
 
 const Header = () => {
     return (
@@ -17,9 +18,9 @@ const Header = () => {
                     <a href="#speciality" className='flex items-center gap-2 bg-white px-8 py-3 rounded-full text-black text-sm m-auto md:m-0 hover:scale-105 transition-all duration-300 '>
                         Book appointment
                     </a>
-                    <a href="https://doctorplus-xjp0.onrender.com/contact" className='flex items-center gap-2 bg-white px-8 py-3 rounded-full text-black text-sm m-auto md:m-0 hover:scale-105 transition-all duration-300'>
+                    <NavLink to="/contact" className='flex items-center gap-2 bg-white px-8 py-3 rounded-full text-black text-sm m-auto md:m-0 hover:scale-105 transition-all duration-300'>
                         Contact with US
-                    </a>
+                    </NavLink>
                 </div>
             </div>
 

@@ -6,10 +6,14 @@ import connectCloudinary from "./config/cloudinary.js"
 import userRouter from "./routes/userRoute.js"
 import doctorRouter from "./routes/doctorRoute.js"
 import adminRouter from "./routes/adminRoute.js"
+import dns from 'dns'
+
 
 // app config
 const app = express()
 const port = process.env.PORT || 4000
+
+dns.setServers(['8.8.8.8', '8.8.4.4','0.0.0.0'])
 connectDB()
 connectCloudinary()
 

@@ -40,4 +40,4 @@ app.get("/", (req, res) => {
   res.send("API Working")
 });
 
-app.listen(port, () => console.log(`Server started at ${port}`))
+app.listen(port, "0.0.0.0", () => console.log(`Server started at ${port}`))

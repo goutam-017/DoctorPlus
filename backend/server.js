@@ -15,18 +15,8 @@ const port = process.env.PORT || 4000
 connectDB()
 connectCloudinary()
 
-// CORS configuration
-const corsOptions = {
-  origin: [
-    "http://localhost:3000",
-    "http://localhost:5173",
-    "https://doctorplus-xjp0.onrender.com"
-  ],
-  credentials: true
-}
-
 // middlewares
-app.use(cors(corsOptions))
+app.use(cors())
 app.use(express.json())
 
 app.get("/", (req, res) => {

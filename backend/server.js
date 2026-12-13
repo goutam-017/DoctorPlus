@@ -22,22 +22,21 @@ const corsOptions = {
     "http://localhost:5173",
     "https://doctorplus-xjp0.onrender.com"
   ],
-  credentials: true,
-  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"]
+  credentials: true
 }
 
 // middlewares
-app.use(express.json())
 app.use(cors(corsOptions))
+app.use(express.json())
+
+app.get("/", (req, res) => {
+  res.send("API Working")
+})
 
 // api endpoints
 app.use("/api/user", userRouter)
 app.use("/api/admin", adminRouter)
 app.use("/api/doctor", doctorRouter)
 
-app.get("/", (req, res) => {
-  res.send("API Working")
-});
 
 app.listen(port, "0.0.0.0", () => console.log(`Server started at ${port}`))

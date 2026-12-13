@@ -8,6 +8,7 @@ const AppContextProvider = (props) => {
 
     const currencySymbol = '₹'
     const backendUrl = import.meta.env.VITE_BACKEND_URL
+    const appAdminUrl = import.meta.env.VITE_APP_ADMIN_URL
 
     const [doctors, setDoctors] = useState([])
     const [token, setToken] = useState(localStorage.getItem('token') ? localStorage.getItem('token') : false)
@@ -59,7 +60,7 @@ const AppContextProvider = (props) => {
         doctors, getDoctosData,
         currencySymbol,
         token, setToken,
-        backendUrl,
+        backendUrl,appAdminUrl,
         userData, setUserData,
         loadUserProfileData
     }
